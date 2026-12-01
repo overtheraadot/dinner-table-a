@@ -9,8 +9,8 @@ Deterministic: the same line every run.
 import os
 
 ENTRY = (
-    "A well-done steak with ketchup is the only honest meal here, "
-    "and the chef should thank me for rescuing it."
+    "A well-done steak drowned in ketchup is the only honest meal here, "
+    "and the chef should thank me for putting it out of its misery."
 )
 
 
